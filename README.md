@@ -1,16 +1,13 @@
 ## Hi there 👋
+```markdown
+# Hi, I'm Ilyaas 👋
 
-<!--
-**ilyaas644/ilyaas644** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- 🌱 I'm currently learning Git and version control
+- 💻 I'm interested in Networking Engineer and security, cloud computing 
+- 📫 How to reach me: ilyaasashraf@gmail.com
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [git-learning-log](https://github.com/ilyaas644/git-learning-log)
+ - My first Git project tracking a learning log
+```
